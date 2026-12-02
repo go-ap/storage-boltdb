@@ -3,10 +3,10 @@ module github.com/go-ap/storage-boltdb
 go 1.26.0
 
 require (
-	github.com/go-ap/activitypub v0.0.0-20261117195929-f28d9e613601
+	github.com/go-ap/activitypub v0.0.0-20261202082010-c4e0f9f03319
 	github.com/go-ap/errors v0.0.0-20261107170344-5391268d9d2c
-	github.com/go-ap/filters v0.0.0-20261120081820-5ee59de928b0
-	github.com/go-ap/storage-conformance-suite v0.0.0-20261120082609-6a8c3ec95e2b
+	github.com/go-ap/filters v0.0.0-20261202082127-5bf2441e20a5
+	github.com/go-ap/storage-conformance-suite v0.0.0-20261202091338-72e64d060812
 	github.com/google/go-cmp v0.7.0
 	github.com/openshift/osin v1.0.2-0.20220317075346-0f4d38c6e53f
 	go.etcd.io/bbolt v1.5.0
